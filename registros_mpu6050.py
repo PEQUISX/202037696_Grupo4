@@ -50,4 +50,3 @@ def consultar_registros():
             print("-> Registro no encontrado.")
 
     print("\nFin de las consultas.")
-    
