@@ -2,7 +2,7 @@
 
 MAX_INTENTOS = 3
 
-registro_mpu = {
+REGISTRO_MPU = {
     "0x3B": {
         "register_name": "ACCEL_XOUT_H",
         "bit_mask": 0xFF,
