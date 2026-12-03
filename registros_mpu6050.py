@@ -24,7 +24,7 @@ REGISTRO_MPU = {
 def buscar_registro(entrada):
     clave = entrada.strip().upper()
 
-    for direccion, info in registro_mpu.items():
+   for direccion, info in REGISTRO_MPU.items():
         if direccion.upper() == clave:
             return info
         if info.get("register_name", "").upper() == clave:
